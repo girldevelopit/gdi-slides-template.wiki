@@ -13,7 +13,8 @@ The sample slides include examples of the most common slide types, including ima
 * Prefer visual explanations to text where possible.
 * Add teachers notes to fill in more details, and for class management notes like pacing and breaks.
 
-To make your slides viewable on the web using GitHub, create a branch called ```gh-pages```. The slides will be viewable at ```http://<username>.github.io/<repositoryname>```
+To make your slides viewable on the web using GitHub, create a branch called ```gh-pages```. The slides will be viewable at ```http://<username>.github.io/<repositoryname>``` 
+Follow [this tip](http://brettterpstra.com/2012/09/26/github-tip-easily-sync-your-master-to-github-pages/) for keeping your `gh-pages` branch up to date.
 
 
 ## Editing Instructions
