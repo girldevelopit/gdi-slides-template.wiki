@@ -19,6 +19,14 @@ Follow [this tip](http://brettterpstra.com/2012/09/26/github-tip-easily-sync-you
 
 ## Editing Instructions
 
+### Compiling Slides and Running Locally
+
+1. Install [Node.js](https://nodejs.org) (v6 or higher)
+2. Open a command line application (e.g. Terminal on Mac or cmd on Windows) and [navigate to the directory](http://www.westwind.com/reference/os-x/commandline/navigation.html) containing these slides 
+3. Run `npm install` from this repository's directory
+4. Run `gem install sass` to install Sass. **Note:** You will need to [download Ruby](https://www.ruby-lang.org/en/documentation/installation) to run this `gem` command.
+5. Run `grunt` from this repository's directory to compile files.
+
 ### Markup
 
 Markup heirarchy needs to be ``<div class="reveal"> <div class="slides"> <section>`` where the ``<section>`` represents one slide and can be repeated indefinitely. If you place multiple ``<section>``'s inside of another ``<section>`` they will be shown as vertical slides. The first of the vertical slides is the "root" of the others (at the top), and it will be included in the horizontal sequence. For example:
