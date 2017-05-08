@@ -31,6 +31,8 @@ We recommend running a local web server when making slide edits. This will allow
 
 From here on out, all you need to do is run `grunt` from this same directory to boot your local web server.
 
+If you get an error `grunt command not found` you need to install `grunt-cli` globally. Run `npm install -g grunt-cli` to do so. 
+
 ### Markup
 
 Markup heirarchy needs to be ``<div class="reveal"> <div class="slides"> <section>`` where the ``<section>`` represents one slide and can be repeated indefinitely. If you place multiple ``<section>``'s inside of another ``<section>`` they will be shown as vertical slides. The first of the vertical slides is the "root" of the others (at the top), and it will be included in the horizontal sequence. For example:
